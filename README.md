@@ -6,7 +6,7 @@
 # Hi, I'm Ulric
 
 Welcome to my GitHub!
-I’m a developer who loves **building, experimenting, and learning by doing** — whether it’s a full-stack web app, an AI experiment, or a random side project that helps me understand technology better.
+I’m a developer who loves **building, experimenting, and learning by doing** - whether it’s a full-stack web app, an AI experiment, or a random side project that helps me understand technology better.
 
 ---
 
@@ -87,7 +87,7 @@ Full-Stack Web Apps • AI Integrations • Real-Time Systems
 
 > “Build. Learn. Repeat.”
 
-I believe in **iteration over perfection** — every version is progress.
+I believe in **iteration over perfection** - every version is progress.
 I enjoy experimenting, sharing, and constantly improving my craft.
 
 ---
