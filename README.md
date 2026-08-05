@@ -5,14 +5,7 @@
 
 # Hi, I'm Ulric
 
-Welcome to my GitHub!
-I’m a developer who loves **building, experimenting, and learning by doing** - whether it’s a full-stack web app, an AI experiment, or a random side project that helps me understand technology better.
-
----
-
-## About Me
-
-I’m **Ulric Aird**, a passionate developer and tech enthusiast who enjoys bringing ideas to life through code.
+a developer who enjoys bringing ideas to life through code.
 
 I’m especially interested in:
 
