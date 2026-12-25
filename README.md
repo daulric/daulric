@@ -91,8 +91,6 @@ I enjoy experimenting, sharing, and constantly improving my craft.
 * Instagram: [@ulricaird](https://instagram.com/ulricaird)
 
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=daulric&theme=github-dark)
-
 <p align="center">
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daulric&theme=chartreuse_dark" alt="Repos per Language" />
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=daulric&theme=chartreuse_dark" alt="Most Commit Language" />
